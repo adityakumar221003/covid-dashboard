@@ -1,0 +1,12 @@
+
+node_modules/
+dist/
+build/
+.git/
+.idea/
+.vscode/
+coverage/
+*.log
+.env
+.env.*
+!.env.example
